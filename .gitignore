@@ -1,7 +1,10 @@
 venv/
+.venv/
 __pycache__/
 *.py[cod]
 .env
 .env.*
 !.env.example
 /models/llama-2-7b-chat.ggmlv3.q4_K_S.bin
+/models/*.gguf
+/models/.cache/
