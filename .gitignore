@@ -7,4 +7,5 @@ __pycache__/
 !.env.example
 /models/llama-2-7b-chat.ggmlv3.q4_K_S.bin
 /models/*.gguf
+!/models/qwen2.5-1.5b-instruct-q4_k_m.gguf
 /models/.cache/
